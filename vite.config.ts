@@ -19,7 +19,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['logo.jpeg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', '404.html'],
+      includeAssets: ['logo.jpeg', 'story-bg.jpg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', '404.html'],
       manifest: {
         name: 'Echo Box — Murph 2026',
         short_name: 'Murph 2026',
