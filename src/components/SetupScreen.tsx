@@ -106,10 +106,8 @@ export function SetupScreen({ onStart }: SetupScreenProps) {
                 placeholder="Ex: Isaias Silva…"
                 aria-invalid={Boolean(validationError)}
                 aria-describedby={validationError ? 'athlete-name-error' : undefined}
-                className={`h-14 w-full rounded-2xl border-2 bg-[#141417] pr-4 pl-12 text-base font-semibold text-white placeholder-[#71717A] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5C518] focus-visible:ring-offset-2 focus-visible:ring-offset-[#09090B] ${
-                  validationError
-                    ? 'border-[#F5C518]'
-                    : 'border-[#2A2A32] focus-visible:border-[#F5C518]'
+                className={`h-14 w-full rounded-2xl border-2 bg-[#141417] pr-4 pl-12 text-base font-semibold text-white placeholder-[#71717A] outline-none transition-[border-color,background-color,box-shadow] duration-150 focus:border-[#F5C518] focus:bg-[#1A180F] focus:shadow-[0_0_0_4px_rgba(245,197,24,0.16)] ${
+                  validationError ? 'border-[#F5C518]' : 'border-[#2A2A32]'
                 }`}
               />
             </div>
