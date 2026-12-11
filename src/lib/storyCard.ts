@@ -62,7 +62,7 @@ export async function generateMurphStoryBlob(
   // Load background & logo in parallel
   const [bgImg, logoImg] = await Promise.all([
     loadImage('./story-bg.jpg'),
-    loadImage('./logo.jpeg'),
+    loadImage('./logo.png'),
   ]);
 
   // 1. Background Artwork (contains outer gold frame, hero artwork & "BE YOUR OWN HERO" banner)
@@ -104,7 +104,7 @@ export async function generateMurphStoryBlob(
   ctx.shadowBlur = 24;
   ctx.shadowOffsetY = 8;
   drawRoundedRect(ctx, logoX, logoY, logoSize, logoSize, 32);
-  ctx.fillStyle = '#0B0B0D';
+  ctx.fillStyle = '#000000';
   ctx.fill();
   ctx.restore();
 

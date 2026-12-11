@@ -13,10 +13,10 @@ export function EchoLogo({ size = 'md', className = '' }: EchoLogoProps) {
   const dim = SIZE_MAP[size];
   return (
     <div
-      className={`relative shrink-0 overflow-hidden rounded-xl border border-[#F5C518]/40 bg-[#181818] ${dim.box} ${className}`}
+      className={`relative shrink-0 overflow-hidden rounded-xl border border-[#F5C518]/40 bg-black ${dim.box} ${className}`}
     >
       <img
-        src="./logo.jpeg"
+        src="./logo.png"
         alt="Logo Echo Box"
         width={dim.px}
         height={dim.px}
